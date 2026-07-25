@@ -23,3 +23,7 @@ export function truncate(input, max = 20, ellipsis = '…') {
   if (s.length <= max) return s;
   return s.slice(0, max - ellipsis.length) + ellipsis;
 }
+
+export function reverse(input) {
+  return String(input).split('').reverse().join('');
+}
