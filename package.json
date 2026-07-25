@@ -1,0 +1,11 @@
+{
+  "name": "textkit",
+  "version": "1.0.0",
+  "description": "Tiny dependency-free text utilities (E2E fixture repo)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "license": "MIT"
+}
