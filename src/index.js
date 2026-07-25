@@ -17,3 +17,9 @@ export function wordCount(input) {
   if (s.length === 0) return 0;
   return s.split(/\s+/).length;
 }
+
+export function truncate(input, max = 20, ellipsis = '…') {
+  const s = String(input);
+  if (s.length <= max) return s;
+  return s.slice(0, max - ellipsis.length) + ellipsis;
+}
